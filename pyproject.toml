@@ -1,6 +1,6 @@
 [project]
 name = "tiny-variable-length-integer-varint"
-version = "0.1.0"
+version = "0.1.1"
 description = "Converts non-negative integers to and from protobuf-style base-128 varints."
 requires-python = ">=3.10"
 dependencies = []
